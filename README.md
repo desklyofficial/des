@@ -1,16 +1,29 @@
-# DESKLY
+# DESKLY — World-class premium e-commerce concept
 
-A demonstration e-commerce website for a proposed Sri Lankan study and workspace accessories business (university E-Commerce assignment).
+A polished, responsive front-end demonstration for the MGS 2204 E-Commerce group assignment.
 
-Features: product search and filter, desk setup builder, desk kit finder, wishlist, cart, demo checkout, order tracking sample, FAQs and feedback forms.
+## Run
+Extract the ZIP and open `index.html` in a modern browser. No build step is needed.
 
-Prices, contacts and reviews are sample data. No real payments are taken and no form data is saved.
+## Interactive features
+- Responsive navigation and editorial landing page
+- Product catalogue, category filters and live search
+- Wishlist toggle and persistent shopping bag (localStorage)
+- Quantity controls, subtotal and simulated checkout
+- Simulated payment method choices (no card data / real money)
+- Group-buy interaction and loyalty programme concept
+- Sample journal, testimonials and FAQ
+- Contact form interaction
+- Demo order tracking (try `DSK-2401`)
+- Floating FAQ chatbot with basic scripted answers
 
-## Files
-- index.html: content
-- styles.css: design
-- script.js: shop functions
-- assets/logo.svg, assets/favicon.svg: logo source files (the logo is built into index.html as JPG)
-- assets/logo.jpg: JPG logo
+## Assignment mapping
+1. Company information: brand, background, vision/value proposition and target audiences.
+2. Product information: product catalogue, descriptions, categories and sample prices.
+3. Payment: checkout with COD, simulated card, online banking and digital wallet.
+4. Digital marketing: promotional strip, group offer, loyalty programme, social links and journal/SEO-ready metadata.
+5. Engagement: sample reviews, FAQ, contact form and chatbot.
+6. Contact: example email/phone and enquiry form.
 
-Photos are loaded from unsplash.com, so an internet connection is needed to see them.
+## Before public submission
+Replace `hello@deskly.example`, the placeholder phone number, all sample prices, product availability and sample testimonials with accurate group-approved details. Images are loaded from Unsplash and require internet access. This is a front-end demonstration only; it does not include production inventory, real accounts, server-side order storage, email delivery, live courier integration or a payment gateway.
